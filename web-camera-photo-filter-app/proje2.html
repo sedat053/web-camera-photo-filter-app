@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+    body{
+
+        background-image: url("resim1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position:center;
+        background-attachment: fixed; 
+        min-height: 100vh; 
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .container{
+        position: fixed;
+        top: 20px;
+        left: 50px;  
+    }
+    .container2{
+        position: fixed;
+        top: 100px;
+        left: 50px;
+    }
+    button {
+        background-color: wheat;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 10px;
+        color:black;
+        font-weight: bold;
+        cursor: pointer;
+        position: fixed;
+        top: 30%;
+        left: 47% ;
+    }
+    button:hover {
+        background: white;
+    }
+
+    audio{
+        position: fixed;
+        bottom: 20px;
+        left: 50px;
+    }
+
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!--sayfada kullanıcıyı ilk karşılayan yazılar-->
+    <div class="container">
+        <h1> welcome to my production page</h1>
+        <div class="container2">
+            <h3>Please hit the button for opening your camera</h3>
+        </div>
+    </div>
+
+    <!--butonlar-->
+       <a href="proje3.html"><button id="cameraon">For Camera ON</button></a>
+
+        <audio src="saintpablo.mp3" controls  ></audio>
+
+    
+</body>
+</html>

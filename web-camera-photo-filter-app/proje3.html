@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <style>
+
+
+    video{
+        width: 100%;
+        max-width: 1400px;
+        height: auto;
+        border-radius: 5px;
+        border: 3px solid #ddd;
+        
+    }
+
+    img {
+        width: 100%;
+        max-width: 1400px;
+        height: auto;
+        border-radius: 5px;
+        border: 3px solid #ddd;
+    }
+
+    canvas {
+        max-width: 100%;
+        border-radius: 5px;
+        border: 3px solid #ddd;
+        display: block;
+    }
+
+    .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+    button {
+        background-color: wheat;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 10px;
+        color:black;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    button:hover {
+        background: red;
+    }
+    button:disabled{
+        background: grey;
+    }
+
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+      <div>
+        <h3>video</h3>
+        <video id="video" autoplay playsinline></video>
+      </div>
+
+      <div class="buttons">
+        <button id="shootphoto">Shoot</button>
+        <button id="applyeffect" disabled>apply effect</button>
+    </div>
+  
+      <div>
+        <h3>photo</h3>
+        <img id="preview" alt="Çekilen fotoğraf">
+        <canvas id="canvas" style="display:none;"></canvas>
+      </div>
+    
+
+    <div style="margin-top: 50px;">
+      <h3>Filtre uygulanmış hali</h3>
+      <img id="processed" alt="Filtre uygulanmış hali">
+    </div>
+    
+  <script src="proje.js"></script>
+</body>
+</html>
+
+<!--
+hep bunu çalıştır terminalde ilk başta
+cd ~/Desktop/html
+uvicorn proje:app --reload --host 127.0.0.1 --port 8000
+-->
